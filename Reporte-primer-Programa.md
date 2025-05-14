@@ -36,6 +36,11 @@ Dentro desde nuestro Programa escribiremos:
 * Cuando se acabe de escribir y ya se haya puesto el ```esc```, se pondrá ```:q``` o ```:q!``` para cerrar el archivo sin guardar algún cambio
 
 * Para guardar los cambios en el documento se pondrá, despues del ```esc```, el comando ```:wq```
+
+* En caso de querer visualizar el contenido del archivo se colocará el comando "cat" seguido del nombre del archivo y su extensión.
+
+     ```cat HelloWorld.java```
+
 >Ejecución del Programa 01
 
 Para poderlo ejecutar pondremos tres comandos seguidos:
