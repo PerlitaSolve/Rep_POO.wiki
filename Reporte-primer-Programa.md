@@ -52,6 +52,9 @@ Para poderlo ejecutar pondremos tres comandos seguidos:
      ```java HelloWorld```
 
 > Evidencia de la Ejecución del Programa
+  
+  
+![ege](https://github.com/user-attachments/assets/61f8e921-c474-46b9-87c6-7064b01502c0)
 
-   
 
+  
