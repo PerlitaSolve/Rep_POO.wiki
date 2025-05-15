@@ -50,8 +50,78 @@ Nos aparecerá un "Agent6 pid" con un número de 4 dígito único
 ssh-add ~/.ssh/id_ed25519.pub
 ssh -T git@github.com
 ```
-Con este último debe aparecer un mensaje de "Successfully authenticated"
+Con este último debe aparecer un mensaje de "Successfully authenticated", esto para verificar conexión, se le pone *yes*
 
 ![image](https://github.com/user-attachments/assets/8f0dc9e5-65d1-41f6-9a14-95b1cb80bf02)
 
+> Verificación 
+* A continuación pondremos el comando 
 
+``` git log```
+
+Este nos permitirá visualizar las ultimas acciones realizadas en esa cuenta
+
+![image](https://github.com/user-attachments/assets/4e2d5391-23a7-40ec-aee8-d21be36a0fb3)
+
+> Estatus
+* Con el comando 
+
+``` git status -s```
+
+![image](https://github.com/user-attachments/assets/1ecb12e5-81db-44fb-8036-58e46142692a)
+
+Podremos ver el estatus de lo que se ah realizado con anterioridad, este debe de aparecer vacío pero en caso contrario colocaremos los siguientes comandos:
+
+      1. ```git .add```
+        Con este podremos cambiar esas letritas rojas por verdes, para poder esconder 
+        esos documento o cambios hechos previamente y podrás verificarlo cuando vuelvas 
+        poner el comando de ```git status -s```
+        
+![image](https://github.com/user-attachments/assets/9f2008d6-1887-419b-ac8b-7926d3c2caad)
+
+    2. ```git commit -m "mod"```
+       Ahora si, con este podrás esconder esos documento sin borrar ninguno
+
+![image](https://github.com/user-attachments/assets/8e6dd9eb-0523-48be-9a04-e30b458d865a)
+
+   3. Y cuando vuelvas a colocar el comando ```git status -s``` deberá aparecer vacío
+
+![image](https://github.com/user-attachments/assets/891dcab3-c745-4802-8db0-a84619461181)
+
+> Creación de repositorio
+
+* Iremos a nuestro perfil de Github y crearemos un nuevo repositorio con el nombre y una  pequeña descripción de lo que se tratará este.
+
+* Una vez echo eso, en nuestra consola pondremos el siguiente comando, seguido del nombre de usuario de nuestro perfil / nombre del repositorio.git
+
+   ```git remote add origin git@github.com:PerlitaSolve/Rep_POO.git```
+
+![image](https://github.com/user-attachments/assets/7e9c9457-7e03-42aa-8b78-a8217bc8618a)
+
+* Después pondremos el comando 
+
+   ```git remote```
+
+Como resultado tendrá que arrojar "Origin"
+
+![image](https://github.com/user-attachments/assets/50d7d35e-49a8-4ef9-8e56-37a2c416909d)
+
+> Subir archivos
+* Para poder subir los archivos de la carpeta donde nos ubicamos pondremos el comando 
+
+```git push -u origin main```
+
+![image](https://github.com/user-attachments/assets/e525a382-e182-4fd4-b122-f55db949cfca)
+
+* Para comprobar pondremos el comando 
+
+```git push```
+
+![image](https://github.com/user-attachments/assets/e1a21ad9-0e14-48c5-87e1-576ac5b0ba60)
+
+*Por último usaremos el comando 
+
+```git pull```
+Para jakar cualquier cambio de la lap, debe devolver que todo esta al día
+
+![image](https://github.com/user-attachments/assets/db71549c-5abe-431a-a1f2-c76ded30b476)
